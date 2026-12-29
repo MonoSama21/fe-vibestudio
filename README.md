@@ -6,6 +6,7 @@
 2. Opcionalmente, configura `GEMINI_MODEL` con un modelo disponible para tu clave. El valor predeterminado es `gemini-3.5-flash-lite`.
 3. Ejecuta `npm run dev`, abre la dirección indicada por Vite y envía un mensaje desde el chat. Reinicia Vite cuando cambies la configuración.
 
+
 El navegador envía la conversación a `/api/gemini`; el servidor conserva la clave y llama a Gemini. El historial se mantiene mientras el chat esté abierto y se reinicia al seleccionar «Nuevo chat» o recargar la página. En Vercel, configura las mismas variables de entorno para el servidor y vuelve a desplegar.
 
 Para conversar por voz, pulsa «Activar voz», permite el acceso al micrófono y habla. El navegador transcribe y envía el mensaje; la respuesta se lee en voz alta. Usa «Hablar» para el siguiente mensaje y «Desactivar voz» para detener la función. Requiere un navegador compatible, como Chrome o Edge, y HTTPS o localhost. Según el navegador, el reconocimiento puede enviar el audio a un servicio externo.
