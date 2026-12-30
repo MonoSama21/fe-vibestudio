@@ -1,0 +1,22 @@
+[
+  {
+    "id": "52829936949",
+    "runNumber": 1,
+    "tag": "@DailyTest",
+    "ambiente": "certificacion",
+    "date": "2026-12-30T23:57:31Z",
+    "dateFormatted": "30/12/2026 23:57",
+    "total": 0,
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0,
+    "status": "passed",
+    "branch": "main",
+    "commit": "d290d7b19b4475cc8871c8564ccb519149b7931a",
+    "commitShort": "d290d7b",
+    "actor": "MonoSama21",
+    "reportUrl": "https://MonoSama21.github.io/fe-vibestudio/reports/52829936949",
+    "actionsUrl": "https://github.com/MonoSama21/fe-vibestudio/actions/runs/52829936949"
+  }
+]
